@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
+  "versionCode": 11,
+  "versionName": "1.10",
   "apk": "ChopeTonDoc.apk",
-  "notes": "Excel : touche une case pour la copier, les liens s'ouvrent enfin."
+  "notes": "Copie de plusieurs cases Excel, texte des PDF, favoris."
 }
