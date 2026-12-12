@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
+  "versionCode": 10,
+  "versionName": "1.9",
   "apk": "ChopeTonDoc.apk",
-  "notes": "Mises à jour directement dans l'appli."
+  "notes": "Excel : touche une case pour la copier, les liens s'ouvrent enfin."
 }
